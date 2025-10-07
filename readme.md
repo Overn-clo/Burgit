@@ -33,4 +33,30 @@ git branch -m (nom ancien) (nom nouveau)
 
 git checkout (nom)
 
+git checkout -b nom-de-votre-nouvelle-branche pour creer une branche et passer direct à celle ci
+
+git add
+
+git commit -m "Drinks added..."
+
+git checkout develop pour se mettre dans la branche develop
+
+git merge feature/drink-list pour fusionner cette branche dans celle de develop
+
+git branch liste toutes les listes
+
+git log --graph --abbrev-commit --decorate
+
 git checkout -b nom-de-votre-nouvelle-branche
+
+git add readme2.md
+
+git commit -m "README.md file added"
+
+git checkout develop
+
+git add readme2.md
+
+git commit -m "README.md file added"
+
+git merge docs/readme-file
